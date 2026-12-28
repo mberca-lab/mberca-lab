@@ -19,14 +19,11 @@
 
 **People Analytics · Applied Data Science · AI Readiness & Adoption**
 
-My work brings together people analytics, applied data science, and research on AI adoption. I work with surveys, measurement
-and mixed-methods research to understand employee experience and how people
-work with AI. My experience also includes customer-facing people analytics at
-LinkedIn Glint and regional workforce measurement at MetLife.
+My background is in applied data science, people science and HR, including seven years at LinkedIn and Microsoft. My work has ranged from statistical modelling, psychometrics and workforce analytics to product analytics, AI adoption research and the development of reusable AI-enabled analytical workflows.
 
-**R is my first choice. Curiosity is the constant.** I like following a question
-through the data, checking what changes the answer, and finding a clear way
-to share it.
+I'm particularly interested in how we measure things, how reliable those measures are, and what we can actually conclude from the data.
+
+R is my go-to language for statistical analysis, though I also work with Python and SQL. I use Claude Code to support development, experimentation and analytical workflows. GitHub is where I explore questions that interest me, try different analytical approaches and share my work in data science and data visualisation.
 
 **[Start here](#start-here)** · **[Research](#selected-research)** · **[Projects](#projects)** · **[Featured study](#featured-study)** · **[Worth a Look](#worth-a-look)** · **[Methods & code](#methods--code)** · **[Connect ↗](https://www.linkedin.com/in/margaritabermejocano/)**
 
